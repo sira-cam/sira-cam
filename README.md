@@ -1,16 +1,14 @@
-## Hi there 👋
+# Sira Camara
 
-<!--
-**sira-cam/sira-cam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity GRC Analyst | AI Governance** · New York
 
-Here are some ideas to get you started:
+I work at the intersection of cybersecurity, risk, compliance, and responsible AI — assessing controls, mapping requirements, and testing whether governance holds in practice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured work
+
+- **[AI Governance Labs](https://github.com/sira-cam/ai-governance-labs)** — control mapping, NYC bias audit, and vendor AI assessment labs with PDF reports
+- **TETHER** — independent research testing AI governing AI: whether human authority stays real when a system is compliant but unsafe
+
+## Focus areas
+
+AI governance · GRC · CMMC / NIST SP 800-171 · bias audits · vendor AI risk · access governance
