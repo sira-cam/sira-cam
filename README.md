@@ -28,17 +28,18 @@ I work at the intersection of cybersecurity, risk, compliance, and responsible A
 
 | Project | What it is | Link |
 | --- | --- | --- |
-| **TETHER** | Independent research testing AI governing AI — whether human authority stays real when a system is compliant but unsafe. Synthetic prototype; no clients or live data. | [Explore](https://muse.ai/s/tether-pxs7e7xpt9c2f/SBB8txJYMFFq60WX8_D6vT_krdhUZQvTp9R50baWLuE) · [Repo](https://github.com/sira-cam/tether) |
+| **TETHER** | Independent research testing AI governing AI — whether human authority stays real when a system is compliant but unsafe. Synthetic prototype; no production data. | [Explore](https://muse.ai/s/tether-pxs7e7xpt9c2f/SBB8txJYMFFq60WX8_D6vT_krdhUZQvTp9R50baWLuE) · [Repo](https://github.com/sira-cam/tether) |
 | **Lab 1 — Control Mapping** | Mapped AI governance requirements to existing controls; 0 of 6 fully covered. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-1-control-mapping.pdf) |
 | **Lab 2 — NYC Bias Audit** | Hiring-tool bias-audit gaps; pause NYC use until closed. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-2-bias-audit.pdf) |
 | **Lab 3 — Vendor AI Assessment** | Human-reviewed scope only; automated sending declined. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-3-vendor-ai-assessment.pdf) |
+| **Lab 4 — Aerospace Cyber GRC** | CMMC Level 2 gap assessment (anonymized): 78 met, 19 partial, 13 not met; POA&M for gaps. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-4-aerospace-cyber-grc.pdf) |
 
 ## GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sira-cam&show_icons=true&hide_border=true&border_radius=0&title_color=2B2118&icon_color=8A6D3B&text_color=2B2118" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api?username=sira-cam&show_icons=true&hide_border=true&title_color=2B2118&icon_color=8A6D3B&text_color=2B2118" alt="GitHub stats">
 </p>
 
 ---
 
-<p align="center"><a href="https://thepinkquran1.my.canva.site/cybersecuritygrc">Portfolio</a> · <a href="https://github.com/sira-cam/ai-governance-labs">AI Governance Labs</a> · <a href="https://github.com/sira-cam/tether">TETHER</a></p>
+<p align="center"><a href="https://thepinkquran1.my.canva.site/cybersecuritygrc">Portfolio</a> · <a href="https://www.linkedin.com/in/sira-camara/">LinkedIn</a></p>
