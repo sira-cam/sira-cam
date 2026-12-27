@@ -6,12 +6,12 @@
   <img src="https://img.shields.io/badge/AI-GOVERNANCE-2B2118?style=flat-square" alt="AI Governance">
   <img src="https://img.shields.io/badge/GRC-8A6D3B?style=flat-square" alt="GRC">
   <img src="https://img.shields.io/badge/NIST-SP_800--171-2B2118?style=flat-square" alt="NIST SP 800-171">
-  <img src="https://img.shields.io/badge/CMMC-LEVEL_2-8A6D3B?style=flat-square" alt="CMMC Level 2">
+  <img src="https://img.shields.io/badge/CMMC-8A6D3B?style=flat-square" alt="CMMC">
 </p>
 
 ---
 
-I work at the intersection of cybersecurity, risk, compliance, and responsible AI — assessing controls, mapping requirements, and testing whether governance holds in practice.
+I work at the intersection of cybersecurity, risk, compliance, and responsible AI — assessing controls, auditing bias, and building governance that holds when AI is compliant but unsafe.
 
 ## Skills
 
@@ -32,7 +32,9 @@ I work at the intersection of cybersecurity, risk, compliance, and responsible A
 | **Lab 1 — Control Mapping** | Mapped AI governance requirements to existing controls; 0 of 6 fully covered. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-1-control-mapping.pdf) |
 | **Lab 2 — NYC Bias Audit** | Hiring-tool bias-audit gaps; pause NYC use until closed. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-2-bias-audit.pdf) |
 | **Lab 3 — Vendor AI Assessment** | Human-reviewed scope only; automated sending declined. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-3-vendor-ai-assessment.pdf) |
-| **Lab 4 — Aerospace Cyber GRC** | CMMC Level 2 gap assessment (anonymized): 78 met, 19 partial, 13 not met; POA&M for gaps. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-4-aerospace-cyber-grc.pdf) |
+| **Lab 4 — Aerospace Cyber GRC** | Supported a CMMC Level 1 assessment and targeted gap work for an anonymized aerospace software startup led by a former NASA engineer; not a CMMC Level 2 assessment. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-4-aerospace-cyber-grc.pdf) |
+| **Lab 5 — AI Agent Oversight** | Synthetic scenario examining oversight, human authority, and controls for AI agents; no production or client data. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-5-ai-agent-oversight.pdf) |
+| **Lab 6 — CMMC Level 2 Software** | Sample scenario applying CMMC Level 2 requirements to a software environment; illustrative only, not a client assessment or certification. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-6-cmmc-level-2-software.pdf) |
 
 ## GitHub stats
 
@@ -42,4 +44,4 @@ I work at the intersection of cybersecurity, risk, compliance, and responsible A
 
 ---
 
-<p align="center"><a href="https://thepinkquran1.my.canva.site/cybersecuritygrc">Portfolio</a> · <a href="https://www.linkedin.com/in/sira-camara/">LinkedIn</a></p>
+<p align="center"><a href="https://thepinkquran1.my.canva.site/cybersecuritygrc">Portfolio</a> · <a href="https://github.com/sira-cam/ai-governance-labs">AI Governance Labs</a> · <a href="https://github.com/sira-cam/tether">TETHER</a></p>
