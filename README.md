@@ -34,7 +34,7 @@ I work at the intersection of cybersecurity, risk, compliance, and responsible A
 | **Lab 3 — Vendor AI Assessment** | Human-reviewed scope only; automated sending declined. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-3-vendor-ai-assessment.pdf) |
 | **Lab 4 — Aerospace Cyber GRC** | Supported a CMMC Level 1 assessment and targeted gap work for an anonymized aerospace software startup led by a former NASA engineer; not a CMMC Level 2 assessment. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-4-aerospace-cyber-grc.pdf) |
 | **Lab 5 — AI Agent Oversight** | Synthetic scenario examining oversight, human authority, and controls for AI agents; no production or client data. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-5-ai-agent-oversight.pdf) |
-| **Lab 6 — CMMC Level 2 Software** | Sample scenario applying CMMC Level 2 requirements to a software environment; illustrative only, not a client assessment or certification. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-6-cmmc-level-2-software.pdf) |
+| **Lab 6 — CMMC Level 2 Software** | Independent lab exercise applying CMMC Level 2 requirements to a software environment; illustrative only, not a client assessment or certification. | [PDF](https://github.com/sira-cam/ai-governance-labs/blob/main/lab-6-cmmc-level-2-software.pdf) |
 
 ## GitHub stats
 
@@ -44,4 +44,4 @@ I work at the intersection of cybersecurity, risk, compliance, and responsible A
 
 ---
 
-<p align="center"><a href="https://thepinkquran1.my.canva.site/cybersecuritygrc">Portfolio</a> · <a href="https://github.com/sira-cam/ai-governance-labs">AI Governance Labs</a> · <a href="https://github.com/sira-cam/tether">TETHER</a></p>
+<p align="center"><a href="https://www.canva.com/design/DAHZBVywNdo/BwEqwdj7IO4P1HbIcskqJA/view">Portfolio</a> · <a href="https://github.com/sira-cam/ai-governance-labs">AI Governance Labs</a> · <a href="https://github.com/sira-cam/tether">TETHER</a></p>
